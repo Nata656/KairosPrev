@@ -4,15 +4,16 @@
 export const site = {
   name: 'Kairós Prev',
   tagline: 'Segurança do Trabalho',
-  phone: '(11) 99820-2287',
+  phone: '(11) 97024-5514',
   // Somente números, com DDI 55 + DDD. Ex.: 5511999999999
-  whatsapp: '5511998202287',
+  whatsapp: '5511970245514',
   // Mensagem que aparece no balão ao passar o mouse no botão do WhatsApp
   whatsappGreeting: 'Kairós Prev agradece seu contato. Como podemos te ajudar?',
   // Texto que já vem escrito para o visitante enviar ao abrir o WhatsApp
   whatsappMessage: 'Olá! Vim pelo site e gostaria de mais informações.',
   email: 'contato@suaempresa.com.br',
-  address: 'Estr. Particular da Codesp, s/n – Ilha Barnabé, Santos – SP, 11095-710',
+  // A empresa não tem endereço fixo: vai até o cliente
+  serviceArea: 'Baixada Santista e região',
   clientPortalUrl: '#',
   social: {
     facebook: '#',

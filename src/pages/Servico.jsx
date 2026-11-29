@@ -2,7 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { FaArrowRight, FaCheckCircle } from 'react-icons/fa'
 import PageBanner from '../components/PageBanner'
 import ServiceIcon from '../components/ServiceIcon'
-import TrainingButtons from '../components/TrainingButtons'
+import TrainingsOverview from '../components/TrainingsOverview'
 import { getService, services } from '../data/services'
 import NotFound from './NotFound'
 
@@ -21,16 +21,7 @@ export default function Servico() {
       <PageBanner image={service.image} imagePosition={service.imagePosition} title={`${service.title}.`} text={service.bannerText} />
 
       {service.hasTrainings ? (
-        <section className="section">
-          <div className="container">
-            <div className="training-intro">
-              <span className="accent-bar" />
-              <h2>Nossos treinamentos</h2>
-              {service.intro && <p>{service.intro}</p>}
-            </div>
-            <TrainingButtons />
-          </div>
-        </section>
+        <TrainingsOverview />
       ) : (
         <section className="section">
           <div className="container split">

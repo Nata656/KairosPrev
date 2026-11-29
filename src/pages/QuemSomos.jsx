@@ -6,17 +6,17 @@ const pillars = [
   {
     Icon: FaBullseye,
     title: 'Missão',
-    text: 'Texto provisório: a missão da empresa em uma ou duas frases.',
+    text: 'Proteger a vida e a saúde dos trabalhadores, oferecendo às empresas soluções em Segurança do Trabalho e Saúde Ocupacional com qualidade, agilidade e total conformidade com a legislação.',
   },
   {
     Icon: FaEye,
     title: 'Visão',
-    text: 'Texto provisório: onde a empresa quer chegar nos próximos anos.',
+    text: 'Ser referência em Segurança e Saúde no Trabalho na Baixada Santista e região, reconhecida pela confiança, pela proximidade com o cliente e pela excelência técnica.',
   },
   {
     Icon: FaHandshake,
     title: 'Valores',
-    text: 'Texto provisório: ética, compromisso com a vida, transparência, responsabilidade…',
+    text: 'Valorização da vida, ética e transparência, compromisso com o cliente, responsabilidade técnica e melhoria contínua.',
   },
 ]
 
@@ -48,6 +48,7 @@ export default function QuemSomos() {
             <h3>Por que escolher a {site.name}?</h3>
             <ul className="check-list">
               <li><FaCheckCircle /> Atendimento a empresas de todos os portes</li>
+              <li><FaCheckCircle /> Atendimento in loco e in company</li>
               <li><FaCheckCircle /> Equipe técnica qualificada</li>
               <li><FaCheckCircle /> Documentação em conformidade com as NRs</li>
               <li><FaCheckCircle /> Gestão integrada de SST e eSocial</li>

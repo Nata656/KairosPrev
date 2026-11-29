@@ -79,9 +79,9 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="footer__title">Endereço</h3>
+          <h3 className="footer__title">Atendimento</h3>
           <ul className="footer__contact">
-            <li><FaMapMarkerAlt /> <span>{site.address}</span></li>
+            <li><FaMapMarkerAlt /> <span>{site.serviceArea}</span></li>
             <li>
               <FaEnvelope /> <a href={`mailto:${site.email}`}>{site.email}</a>
             </li>
