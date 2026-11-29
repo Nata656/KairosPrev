@@ -17,7 +17,8 @@ export default function Contato() {
   return (
     <>
       <PageBanner
-        image={null /* ex.: 'images/contato.jpg' */}
+        image="images/contato.jpg"
+        imagePosition="center 30%"
         title="Atendimento."
         text={`Atendemos em todo o território nacional – tel.: ${site.phone}, e-mail: ${site.email}.`}
       />
