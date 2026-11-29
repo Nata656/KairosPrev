@@ -152,9 +152,9 @@ a.card:hover {
   width: 120px;
   height: 120px;
   margin: 0 auto 20px;
-  border: 5px solid var(--green-800);
+  border: 5px solid var(--green-600);
   border-radius: 50%;
-  color: var(--green-800);
+  color: var(--green-600);
   font-size: 3rem;
 }
 
@@ -288,9 +288,176 @@ a.card:hover {
   color: var(--orange-600);
 }
 
-/* ===== Página não encontrada ===== */
-.notfound {
+/* ===== Treinamentos: botões ===== */
+.training-intro {
+  max-width: 760px;
+  margin-bottom: 40px;
+}
+
+.training-intro h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.training-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.training-btn {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--green-600);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 14px rgba(11, 42, 25, 0.06);
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.training-btn:hover,
+.training-btn:focus-visible {
+  transform: translateY(-3px);
+  border-left-color: var(--orange-500);
+  box-shadow: 0 12px 28px rgba(11, 42, 25, 0.12);
+}
+
+.training-btn__code {
+  flex-shrink: 0;
+  min-width: 74px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: var(--green-600);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.9rem;
   text-align: center;
+}
+
+.training-btn__title {
+  flex: 1;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--heading);
+  line-height: 1.3;
+}
+
+.training-btn__arrow {
+  flex-shrink: 0;
+  color: var(--orange-500);
+  transition: transform 0.2s;
+}
+
+.training-btn:hover .training-btn__arrow {
+  transform: translateX(4px);
+}
+
+/* ===== Página de treinamento ===== */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 32px;
+  color: var(--green-800);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--orange-600);
+}
+
+.training-audience {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 16px;
+  background: var(--orange-100);
+  border-radius: var(--radius);
+}
+
+.training-audience svg {
+  flex-shrink: 0;
+  margin-top: 4px;
+  color: var(--orange-600);
+}
+
+.training-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+/* ===== Página não encontrada (404) ===== */
+.notfound-hero {
+  min-height: 620px;
+  text-align: center;
+}
+
+.notfound-hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.notfound-hero__content > * {
+  max-width: 640px;
+}
+
+.notfound-hero__sign {
+  font-size: 3rem;
+  color: var(--orange-500);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.notfound-hero__code {
+  margin: 0 0 8px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(5.5rem, 18vw, 10rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: transparent;
+  /* Faixa zebrada de sinalização (laranja e branco) dentro do número */
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--orange-500) 0 18px,
+    #fff 18px 36px
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.notfound-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.btn--light {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn--light:hover {
+  background: #fff;
+  color: var(--green-900);
+}
+
+.notfound-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
 }
 
 /* ===== Responsivo ===== */

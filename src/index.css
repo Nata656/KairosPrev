@@ -1,20 +1,22 @@
 /* ===== Cores e medidas do site — ajuste aqui ===== */
+/* Cores da marca Kairós Prev: verde #009B3A e laranja #FF5E00.
+   Os demais tons são variações delas (mais escuras para fundos e textos). */
 :root {
-  --green-950: #0b2a19;
-  --green-900: #12391f;
-  --green-800: #14532d;
-  --green-600: #16a34a;
-  --green-100: #dcfce7;
-  --orange-600: #ea580c;
-  --orange-500: #f97316;
-  --orange-100: #ffedd5;
+  --green-950: #00230d;
+  --green-900: #003a17;
+  --green-800: #007a2e;
+  --green-600: #009b3a; /* verde da marca */
+  --green-100: #dcf4e4;
+  --orange-600: #d94f00;
+  --orange-500: #ff5e00; /* laranja da marca */
+  --orange-100: #ffe8da;
 
   --bg: #ffffff;
-  --bg-soft: #f2f7f3;
-  --text: #2b3a31;
-  --text-muted: #5b6b61;
+  --bg-soft: #f1f8f3;
+  --text: #24352a;
+  --text-muted: #56685c;
   --heading: var(--green-900);
-  --border: #dfe8e1;
+  --border: #dbe9df;
 
   --font-heading: 'Poppins', system-ui, sans-serif;
   --font-body: 'Open Sans', system-ui, sans-serif;

@@ -1,4 +1,4 @@
-# ThiagoSeg – Site de Segurança do Trabalho
+# Kairós Prev – Site de Segurança do Trabalho
 
 Site institucional feito em **React + Vite** com **React Router**.
 

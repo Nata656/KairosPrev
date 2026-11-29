@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { FaArrowRight, FaCheckCircle } from 'react-icons/fa'
 import PageBanner from '../components/PageBanner'
 import ServiceIcon from '../components/ServiceIcon'
+import TrainingButtons from '../components/TrainingButtons'
 import { getService, services } from '../data/services'
 import NotFound from './NotFound'
 
@@ -17,26 +18,39 @@ export default function Servico() {
 
   return (
     <>
-      <PageBanner image={service.image} title={`${service.title}.`} text={service.bannerText} />
+      <PageBanner image={service.image} imagePosition={service.imagePosition} title={`${service.title}.`} text={service.bannerText} />
 
-      <section className="section">
-        <div className="container split">
-          <div>
-            <span className="accent-bar" />
-            <h2>{service.title}</h2>
-            <p>{service.intro}</p>
-            <Link to="/contato" className="btn">Solicitar orçamento</Link>
+      {service.hasTrainings ? (
+        <section className="section">
+          <div className="container">
+            <div className="training-intro">
+              <span className="accent-bar" />
+              <h2>Nossos treinamentos</h2>
+              {service.intro && <p>{service.intro}</p>}
+            </div>
+            <TrainingButtons />
           </div>
-          <div className="panel">
-            <h3>O que fazemos</h3>
-            <ul className="check-list">
-              {service.items.map((item) => (
-                <li key={item}><FaCheckCircle /> {item}</li>
-              ))}
-            </ul>
+        </section>
+      ) : (
+        <section className="section">
+          <div className="container split">
+            <div>
+              <span className="accent-bar" />
+              <h2>{service.title}</h2>
+              <p>{service.intro}</p>
+              <Link to="/contato" className="btn">Solicitar orçamento</Link>
+            </div>
+            <div className="panel">
+              <h3>O que fazemos</h3>
+              <ul className="check-list">
+                {service.items.map((item) => (
+                  <li key={item}><FaCheckCircle /> {item}</li>
+                ))}
+              </ul>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       <section className="section section--soft">
         <div className="container">

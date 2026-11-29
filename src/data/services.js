@@ -24,22 +24,14 @@ export const services = [
     slug: 'treinamentos',
     title: 'Treinamentos',
     icon: 'training',
-    image: null,
+    image: 'images/toolbox-geral.jpeg',
     bannerText:
       'Capacitação prática e teórica conforme as Normas Regulamentadoras, com certificado.',
     summary: 'Cursos e capacitações conforme as Normas Regulamentadoras.',
-    intro:
-      'Texto provisório: descreva o formato dos treinamentos (in company, presencial, online), carga horária e emissão de certificados.',
-    items: [
-      'NR-05 – CIPA',
-      'NR-06 – Equipamentos de Proteção Individual',
-      'NR-10 – Segurança em Instalações Elétricas',
-      'NR-11 – Operação de Empilhadeira',
-      'NR-12 – Segurança em Máquinas e Equipamentos',
-      'NR-33 – Espaço Confinado',
-      'NR-35 – Trabalho em Altura',
-      'Brigada de Incêndio e Primeiros Socorros',
-    ],
+    intro: '',
+    // A lista de treinamentos (botões) vem de src/data/trainings.js
+    hasTrainings: true,
+    items: [],
   },
   {
     slug: 'solucao',

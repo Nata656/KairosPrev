@@ -7,17 +7,17 @@
   color: #fff;
   /* Fundo padrão enquanto não houver foto */
   background:
-    radial-gradient(circle at 85% 20%, rgba(249, 115, 22, 0.22), transparent 45%),
+    radial-gradient(circle at 85% 20%, rgba(255, 94, 0, 0.25), transparent 45%),
     repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0 2px, transparent 2px 22px),
-    linear-gradient(135deg, var(--green-950), var(--green-800));
+    linear-gradient(135deg, var(--green-950) 0%, var(--green-800) 65%, var(--green-600) 100%);
   overflow: hidden;
 }
 
 /* Com foto: a foto fica embaixo de uma camada verde escura */
 .banner--photo {
   background:
-    linear-gradient(rgba(11, 42, 25, 0.78), rgba(11, 42, 25, 0.7)),
-    var(--banner-image) center / cover no-repeat;
+    linear-gradient(110deg, rgba(0, 35, 13, 0.88) 0%, rgba(0, 58, 23, 0.75) 55%, rgba(0, 155, 58, 0.45) 100%),
+    var(--banner-image) var(--banner-position, center) / cover no-repeat;
 }
 
 .banner--tall {
