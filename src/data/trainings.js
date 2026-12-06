@@ -13,7 +13,8 @@ export const trainings = [
     code: 'NR-05',
     title: 'CIPA',
     fullTitle: 'Comissão Interna de Prevenção de Acidentes e de Assédio',
-    image: null,
+    image: 'images/nr-05.jpg',
+    imagePosition: 'center 40%',
     summary: 'Capacitação dos membros da CIPA para prevenir acidentes e doenças no trabalho.',
     description:
       'Prepara os membros da CIPA para identificar riscos, investigar acidentes, propor melhorias e acompanhar as ações de prevenção na empresa, incluindo o combate ao assédio.',
@@ -32,7 +33,8 @@ export const trainings = [
     code: 'NR-06',
     title: 'EPI',
     fullTitle: 'Equipamentos de Proteção Individual',
-    image: null,
+    image: 'images/nr-06.jpg',
+    imagePosition: 'center 55%',
     summary: 'Uso correto, guarda e conservação dos Equipamentos de Proteção Individual.',
     description:
       'Orienta os trabalhadores sobre a escolha, o uso adequado, a higienização e a conservação dos EPIs, reforçando a responsabilidade de empregador e empregado.',
@@ -50,7 +52,8 @@ export const trainings = [
     code: 'NR-10',
     title: 'Segurança em Eletricidade',
     fullTitle: 'Segurança em Instalações e Serviços em Eletricidade',
-    image: null,
+    image: 'images/nr-10.jpg',
+    imagePosition: 'center 35%',
     summary: 'Prevenção de acidentes em instalações e serviços com eletricidade.',
     description:
       'Capacita profissionais que trabalham com instalações elétricas a reconhecer os riscos, aplicar medidas de controle e atuar com segurança, incluindo procedimentos de emergência.',
@@ -69,7 +72,8 @@ export const trainings = [
     code: 'NR-11',
     title: 'Operação de Empilhadeira',
     fullTitle: 'Transporte, Movimentação, Armazenagem e Manuseio de Materiais',
-    image: null,
+    image: 'images/nr-11.jpg',
+    imagePosition: 'center 45%',
     summary: 'Formação de operadores de empilhadeira e equipamentos de movimentação.',
     description:
       'Forma operadores para conduzir empilhadeiras e equipamentos de movimentação de cargas com segurança, com parte teórica e prática.',
@@ -88,7 +92,8 @@ export const trainings = [
     code: 'NR-12',
     title: 'Máquinas e Equipamentos',
     fullTitle: 'Segurança no Trabalho em Máquinas e Equipamentos',
-    image: null,
+    image: 'images/nr-12.jpg',
+    imagePosition: 'center 35%',
     summary: 'Operação segura de máquinas e equipamentos.',
     description:
       'Capacita operadores e mantenedores a trabalhar com máquinas e equipamentos conhecendo seus riscos, dispositivos de segurança e procedimentos seguros.',
@@ -107,7 +112,8 @@ export const trainings = [
     code: 'NR-18',
     title: 'Construção Civil',
     fullTitle: 'Segurança e Saúde no Trabalho na Indústria da Construção',
-    image: null,
+    image: 'images/nr-18.jpg',
+    imagePosition: 'center 40%',
     summary: 'Segurança no canteiro de obras e nas atividades da construção.',
     description:
       'Orienta os trabalhadores da construção sobre os riscos do canteiro de obras e as medidas de prevenção, do trabalho em altura às máquinas e instalações provisórias.',
@@ -126,7 +132,8 @@ export const trainings = [
     code: 'NR-20',
     title: 'Inflamáveis e Combustíveis',
     fullTitle: 'Segurança e Saúde no Trabalho com Inflamáveis e Combustíveis',
-    image: null,
+    image: 'images/nr-20.jpg',
+    imagePosition: 'center 40%',
     summary: 'Trabalho seguro com inflamáveis e combustíveis.',
     description:
       'Capacita os trabalhadores que atuam em instalações com inflamáveis e combustíveis a reconhecer os riscos, prevenir incêndios e explosões e agir em emergências.',
@@ -145,7 +152,8 @@ export const trainings = [
     code: 'NR-33',
     title: 'Espaço Confinado',
     fullTitle: 'Segurança e Saúde nos Trabalhos em Espaços Confinados',
-    image: null,
+    image: 'images/nr-33.jpg',
+    imagePosition: 'center 45%',
     summary: 'Entrada e trabalho seguro em espaços confinados.',
     description:
       'Prepara trabalhadores autorizados, vigias e supervisores de entrada para atuar em espaços confinados com segurança, do reconhecimento dos riscos ao resgate.',
@@ -164,7 +172,8 @@ export const trainings = [
     code: 'NR-35',
     title: 'Trabalho em Altura',
     fullTitle: 'Trabalho em Altura',
-    image: null,
+    image: 'images/nr-35.jpg',
+    imagePosition: 'center 30%',
     summary: 'Atividades acima de 2 metros com segurança.',
     description:
       'Capacita os trabalhadores para executar atividades acima de 2 metros do nível inferior, onde haja risco de queda, com planejamento, equipamentos adequados e procedimentos seguros.',

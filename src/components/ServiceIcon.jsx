@@ -1,4 +1,4 @@
-import { FaChalkboardTeacher, FaClipboardCheck, FaCogs, FaFileUpload, FaHeartbeat } from 'react-icons/fa'
+import { FaBalanceScale, FaChalkboardTeacher, FaClipboardCheck, FaCogs, FaFileUpload, FaHeartbeat } from 'react-icons/fa'
 
 const icons = {
   health: FaHeartbeat,
@@ -6,6 +6,7 @@ const icons = {
   solution: FaClipboardCheck,
   esocial: FaFileUpload,
   machine: FaCogs,
+  pericia: FaBalanceScale,
 }
 
 export default function ServiceIcon({ name, ...props }) {

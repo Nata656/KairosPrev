@@ -11,16 +11,17 @@ export const site = {
   whatsappGreeting: 'Kairós Prev agradece seu contato. Como podemos te ajudar?',
   // Texto que já vem escrito para o visitante enviar ao abrir o WhatsApp
   whatsappMessage: 'Olá! Vim pelo site e gostaria de mais informações.',
-  email: 'contato@suaempresa.com.br',
+  email: 'thiagocdo2016@gmail.com',
   // A empresa não tem endereço fixo: vai até o cliente
-  serviceArea: 'Baixada Santista e região',
-  clientPortalUrl: '#',
+  serviceArea: 'Baixada Santista, São Paulo e região',
   social: {
-    facebook: '#',
-    instagram: '#',
-    linkedin: '#',
     google: '#',
   },
 }
 
 export const whatsappLink = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappMessage)}`
+
+// Botão "Solicitar orçamento" do topo do site
+export const quoteLink = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(
+  'Olá! Vim pelo site e gostaria de solicitar um orçamento.',
+)}`

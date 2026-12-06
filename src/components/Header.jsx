@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { FaBars, FaChevronDown, FaTimes } from 'react-icons/fa'
+import { FaBars, FaChevronDown, FaTimes, FaWhatsapp } from 'react-icons/fa'
 import Logo from './Logo'
 import { services } from '../data/services'
-import { site } from '../data/site'
+import { quoteLink, site } from '../data/site'
 import './Header.css'
 
 export default function Header() {
@@ -75,8 +75,8 @@ export default function Header() {
 
           <NavLink to="/contato" className={navClass}>Contato</NavLink>
 
-          <a href={site.clientPortalUrl} className="btn header__cta">
-            Portal do Cliente
+          <a href={quoteLink} target="_blank" rel="noreferrer" className="btn header__cta">
+            <FaWhatsapp /> Solicitar orçamento
           </a>
         </nav>
       </div>

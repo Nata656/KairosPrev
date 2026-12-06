@@ -1,4 +1,4 @@
-// Conteúdo das páginas de Serviços. Textos provisórios — substituir pelos definitivos.
+// Conteúdo das páginas de Serviços.
 // `image`: caminho de uma foto em /public/images (ex.: 'images/nr12.jpg'). null = fundo padrão.
 
 export const services = [
@@ -6,12 +6,13 @@ export const services = [
     slug: 'saude-ocupacional',
     title: 'Saúde Ocupacional',
     icon: 'health',
-    image: null,
+    image: 'images/saude-ocupacional.jpg',
+    imagePosition: 'center 40%',
     bannerText:
       'Cuidamos da saúde dos seus colaboradores com programas e exames de acordo com a legislação vigente.',
     summary: 'PCMSO, ASO e gestão completa dos exames ocupacionais.',
     intro:
-      'Texto provisório: apresente aqui como a empresa atua em Saúde Ocupacional, o diferencial do atendimento e a quem o serviço se destina.',
+      'Cuidamos da saúde dos seus colaboradores do admissional ao demissional. Elaboramos e acompanhamos o PCMSO, organizamos a agenda de exames e mantemos os ASOs sempre em dia, garantindo que cada trabalhador esteja apto para a sua função e que a empresa cumpra a NR-07 sem preocupações.',
     items: [
       'PCMSO – Programa de Controle Médico de Saúde Ocupacional',
       'ASO – Atestado de Saúde Ocupacional',
@@ -37,31 +38,32 @@ export const services = [
     slug: 'solucao',
     title: 'Solução',
     icon: 'solution',
-    image: null,
+    image: 'images/solucao.jpg',
+    imagePosition: 'center 40%',
     bannerText:
       'Documentação técnica, laudos e assessoria para manter sua empresa em conformidade.',
-    summary: 'PGR, LTCAT, laudos técnicos, auditorias e perícias.',
+    summary: 'PGR, LTCAT, PPP, laudos técnicos e auditorias.',
     intro:
-      'Texto provisório: explique o que a empresa entrega dentro de "Solução" e como funciona o acompanhamento.',
+      'Reunimos em um só lugar toda a documentação técnica que a sua empresa precisa: programas, laudos e avaliações elaborados por profissionais habilitados, com visitas ao local de trabalho e acompanhamento contínuo para manter tudo atualizado e em conformidade com a legislação.',
     items: [
       'PGR / GRO – Programa de Gerenciamento de Riscos',
       'LTCAT – Laudo Técnico das Condições Ambientais do Trabalho',
       'Laudos de Insalubridade e Periculosidade',
       'PPP – Perfil Profissiográfico Previdenciário',
       'Auditoria de Segurança do Trabalho',
-      'Assistência Técnica em Perícias',
     ],
   },
   {
     slug: 'esocial',
     title: 'eSocial',
     icon: 'esocial',
-    image: null,
+    image: 'images/e-social.jpg',
+    imagePosition: 'center 35%',
     bannerText:
       'Envio e gestão dos eventos de Segurança e Saúde no Trabalho (SST) no eSocial.',
     summary: 'Envio dos eventos de SST: S-2210, S-2220 e S-2240.',
     intro:
-      'Texto provisório: explique como a empresa cuida do envio dos eventos de SST, evitando multas e retrabalho.',
+      'Cuidamos de todo o envio dos eventos de Segurança e Saúde no Trabalho ao eSocial, dentro dos prazos e com as informações corretas. Assim a sua empresa evita multas, retrabalho e pendências, e o seu RH ganha tempo para focar no que importa.',
     items: [
       'S-2210 – Comunicação de Acidente de Trabalho (CAT)',
       'S-2220 – Monitoramento da Saúde do Trabalhador (ASO)',
@@ -70,21 +72,23 @@ export const services = [
     ],
   },
   {
-    slug: 'nr-12',
-    title: 'NR-12',
-    icon: 'machine',
-    image: null,
+    slug: 'assistente-de-pericia',
+    title: 'Assistente de Perícia',
+    icon: 'pericia',
+    image: 'images/assistente-de-pericia.jpg',
+    imagePosition: 'center 30%',
     bannerText:
-      'Segurança no trabalho em máquinas e equipamentos: da análise de risco à adequação.',
-    summary: 'Inventário, apreciação de risco e adequação de máquinas.',
+      'Assistência técnica em perícias judiciais de insalubridade e periculosidade, defendendo os interesses da sua empresa no processo.',
+    summary: 'Assistência técnica em perícias de insalubridade e periculosidade.',
     intro:
-      'Texto provisório: descreva como funciona o processo de adequação à NR-12, do levantamento inicial à entrega do laudo.',
+      'Em ações trabalhistas que discutem adicional de insalubridade (NR-15) ou de periculosidade (NR-16), atuamos como assistente técnico da sua empresa: acompanhamos a perícia, analisamos o laudo do perito judicial e apresentamos parecer técnico fundamentado.',
     items: [
-      'Inventário de máquinas e equipamentos',
-      'Apreciação e análise de riscos',
-      'Laudo técnico de conformidade',
-      'Projeto de adequação',
-      'Treinamento de operadores',
+      'Análise do processo e das condições do posto de trabalho',
+      'Elaboração de quesitos técnicos',
+      'Acompanhamento da diligência pericial',
+      'Avaliações ambientais (ruído, calor, agentes químicos)',
+      'Parecer técnico do assistente',
+      'Impugnação e manifestação sobre o laudo pericial',
     ],
   },
 ]

@@ -1,10 +1,7 @@
 import { Link } from 'react-router-dom'
 import {
   FaEnvelope,
-  FaFacebookF,
   FaGoogle,
-  FaInstagram,
-  FaLinkedinIn,
   FaMapMarkerAlt,
   FaWhatsapp,
 } from 'react-icons/fa'
@@ -14,9 +11,6 @@ import { site, whatsappLink } from '../data/site'
 import './Footer.css'
 
 const socials = [
-  { key: 'facebook', label: 'Facebook', Icon: FaFacebookF },
-  { key: 'instagram', label: 'Instagram', Icon: FaInstagram },
-  { key: 'linkedin', label: 'LinkedIn', Icon: FaLinkedinIn },
   { key: 'google', label: 'Google', Icon: FaGoogle },
 ]
 

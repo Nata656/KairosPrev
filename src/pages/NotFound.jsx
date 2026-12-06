@@ -1,3 +1,4 @@
+import PageTitle from '../components/PageTitle'
 import { Link } from 'react-router-dom'
 import { FaArrowRight, FaExclamationTriangle, FaHome, FaWhatsapp } from 'react-icons/fa'
 import { services } from '../data/services'
@@ -15,6 +16,7 @@ const shortcuts = [
 export default function NotFound() {
   return (
     <>
+      <PageTitle title="Página não encontrada" />
       <section className="banner notfound-hero">
         <div className="container notfound-hero__content">
           <div className="notfound-hero__sign" aria-hidden="true">

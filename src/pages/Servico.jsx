@@ -1,4 +1,5 @@
-import { Link, useParams } from 'react-router-dom'
+import PageTitle from '../components/PageTitle'
+import { Link, Navigate, useParams } from 'react-router-dom'
 import { FaArrowRight, FaCheckCircle } from 'react-icons/fa'
 import PageBanner from '../components/PageBanner'
 import ServiceIcon from '../components/ServiceIcon'
@@ -12,12 +13,15 @@ export default function Servico() {
   const { slug } = useParams()
   const service = getService(slug)
 
+  // NR-12 deixou de ser serviço e virou treinamento: o link antigo leva para a página nova
+  if (slug === 'nr-12') return <Navigate to="/servicos/treinamentos/nr-12" replace />
   if (!service) return <NotFound />
 
   const others = services.filter((s) => s.slug !== slug)
 
   return (
     <>
+      <PageTitle title={service.title} />
       <PageBanner image={service.image} imagePosition={service.imagePosition} title={`${service.title}.`} text={service.bannerText} />
 
       {service.hasTrainings ? (

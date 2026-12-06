@@ -1,3 +1,4 @@
+import PageTitle from '../components/PageTitle'
 import { Link, useParams } from 'react-router-dom'
 import { FaArrowLeft, FaCheckCircle, FaUsers, FaWhatsapp } from 'react-icons/fa'
 import PageBanner from '../components/PageBanner'
@@ -21,6 +22,7 @@ export default function Treinamento() {
 
   return (
     <>
+      <PageTitle title={heading} />
       <PageBanner
         image={training.image}
         imagePosition={training.imagePosition}

@@ -1,3 +1,4 @@
+import PageTitle from '../components/PageTitle'
 import { FaChartLine, FaHardHat, FaShieldAlt } from 'react-icons/fa'
 import PageBanner from '../components/PageBanner'
 
@@ -20,23 +21,24 @@ const features = [
   {
     Icon: FaChartLine,
     title: 'Indicadores',
-    text: 'Texto provisório: acompanhe vencimentos, exames e treinamentos com relatórios claros.',
+    text: 'Acompanhe vencimentos de exames, treinamentos e documentos com relatórios claros, para decidir com base em dados e agir antes dos prazos.',
   },
   {
     Icon: FaHardHat,
     title: 'Segurança do Trabalho',
-    text: 'Texto provisório: PGR, EPIs, inspeções e laudos organizados por unidade e função.',
+    text: 'PGR, controle de EPIs, inspeções e laudos organizados por unidade e função, com a prevenção de acidentes no centro de cada ação.',
   },
   {
     Icon: FaShieldAlt,
     title: 'Conformidade',
-    text: 'Texto provisório: eventos do eSocial enviados no prazo, sem multas nem retrabalho.',
+    text: 'Sua empresa sempre em dia com as Normas Regulamentadoras e com os eventos de SST do eSocial, sem multas nem retrabalho.',
   },
 ]
 
 export default function GestaoIntegrada() {
   return (
     <>
+      <PageTitle title="Gestão Integrada" />
       <PageBanner
         overlap
         image="images/gestao-integrada.jpg"

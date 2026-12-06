@@ -1,3 +1,4 @@
+import PageTitle from '../components/PageTitle'
 import { FaArrowRight, FaEnvelope, FaMapMarkerAlt, FaWhatsapp } from 'react-icons/fa'
 import PageBanner from '../components/PageBanner'
 import { site, whatsappLink } from '../data/site'
@@ -7,6 +8,7 @@ import { site, whatsappLink } from '../data/site'
 export default function Contato() {
   return (
     <>
+      <PageTitle title="Contato" />
       <PageBanner
         image="images/contato.jpg"
         imagePosition="center 30%"

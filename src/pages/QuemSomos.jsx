@@ -1,3 +1,4 @@
+import PageTitle from '../components/PageTitle'
 import { FaBullseye, FaCheckCircle, FaEye, FaHandshake } from 'react-icons/fa'
 import PageBanner from '../components/PageBanner'
 import { site } from '../data/site'
@@ -11,7 +12,7 @@ const pillars = [
   {
     Icon: FaEye,
     title: 'Visão',
-    text: 'Ser referência em Segurança e Saúde no Trabalho na Baixada Santista e região, reconhecida pela confiança, pela proximidade com o cliente e pela excelência técnica.',
+    text: 'Ser referência em Segurança e Saúde no Trabalho na Baixada Santista, em São Paulo e região, reconhecida pela confiança, pela proximidade com o cliente e pela excelência técnica.',
   },
   {
     Icon: FaHandshake,
@@ -23,6 +24,7 @@ const pillars = [
 export default function QuemSomos() {
   return (
     <>
+      <PageTitle title="Quem Somos" />
       <PageBanner
         image="images/atividade-em-equipe.jpeg"
         imagePosition="center 62%"
@@ -36,12 +38,15 @@ export default function QuemSomos() {
             <span className="accent-bar" />
             <h2>Sobre a {site.name}</h2>
             <p>
-              Texto provisório: conte aqui a história da empresa — quando começou, quem é o responsável técnico, a
-              experiência da equipe e o tipo de cliente atendido.
+              A {site.name} é uma consultoria em Segurança do Trabalho e Saúde Ocupacional que nasceu com um propósito
+              claro: proteger a vida de quem trabalha e ajudar as empresas a cumprirem a legislação de forma simples e
+              sem burocracia. Com uma equipe técnica experiente, atendemos empresas de todos os portes, dos mais
+              diversos segmentos, na Baixada Santista, em São Paulo e região.
             </p>
             <p>
-              Texto provisório: destaque os diferenciais, como atendimento personalizado, agilidade na entrega da
-              documentação e acompanhamento contínuo.
+              Nosso diferencial é estar perto do cliente: vamos até a sua empresa, conhecemos a rotina de cada setor e
+              oferecemos soluções sob medida — da elaboração de programas e laudos aos treinamentos práticos e ao envio
+              dos eventos de SST no eSocial —, com agilidade na entrega e acompanhamento contínuo.
             </p>
           </div>
           <div className="panel">

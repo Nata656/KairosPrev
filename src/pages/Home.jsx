@@ -1,3 +1,4 @@
+import PageTitle from '../components/PageTitle'
 import { Link } from 'react-router-dom'
 import { FaArrowRight, FaCheckCircle, FaFileUpload } from 'react-icons/fa'
 import PageBanner from '../components/PageBanner'
@@ -7,6 +8,7 @@ import { services } from '../data/services'
 export default function Home() {
   return (
     <>
+      <PageTitle />
       <PageBanner
         tall
         image="images/combate-a-incendio.jpeg"
