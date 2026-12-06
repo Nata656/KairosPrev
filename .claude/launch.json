@@ -10,7 +10,7 @@
     {
       "name": "pages-preview",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["vite", "preview", "--base", "/ThiagoSeg/", "--port", "4173", "--strictPort"],
+      "runtimeArgs": ["vite", "preview", "--base", "/KairosPrev/", "--port", "4173", "--strictPort"],
       "port": 4173
     }
   ]

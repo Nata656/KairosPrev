@@ -34,7 +34,7 @@ jobs:
           BASE_PATH: /${{ github.event.repository.name }}/
 
       # O GitHub Pages não conhece as rotas do React: ao abrir direto
-      # /ThiagoSeg/contato ele mostraria 404. Com uma cópia do index.html
+      # /KairosPrev/contato ele mostraria 404. Com uma cópia do index.html
       # como 404.html, o React assume e mostra a página certa.
       - name: Ajustar rotas para o GitHub Pages
         run: cp dist/index.html dist/404.html
