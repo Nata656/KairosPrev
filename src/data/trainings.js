@@ -93,7 +93,7 @@ export const trainings = [
     title: 'Máquinas e Equipamentos',
     fullTitle: 'Segurança no Trabalho em Máquinas e Equipamentos',
     image: 'images/nr-12.jpg',
-    imagePosition: 'center 35%',
+    imagePosition: 'center 45%',
     summary: 'Operação segura de máquinas e equipamentos.',
     description:
       'Capacita operadores e mantenedores a trabalhar com máquinas e equipamentos conhecendo seus riscos, dispositivos de segurança e procedimentos seguros.',
@@ -113,7 +113,7 @@ export const trainings = [
     title: 'Construção Civil',
     fullTitle: 'Segurança e Saúde no Trabalho na Indústria da Construção',
     image: 'images/nr-18.jpg',
-    imagePosition: 'center 40%',
+    imagePosition: 'center 70%',
     summary: 'Segurança no canteiro de obras e nas atividades da construção.',
     description:
       'Orienta os trabalhadores da construção sobre os riscos do canteiro de obras e as medidas de prevenção, do trabalho em altura às máquinas e instalações provisórias.',
@@ -192,7 +192,8 @@ export const trainings = [
     code: 'Brigada',
     title: 'Brigada de Incêndio e Primeiros Socorros',
     fullTitle: 'Brigada de Incêndio e Primeiros Socorros',
-    image: 'images/combate-a-incendio.jpeg',
+    image: 'images/brigada-de-incendio.jpg',
+    imagePosition: 'center 30%',
     summary: 'Prevenção e combate a incêndio, abandono de área e primeiros socorros.',
     description:
       'Forma a brigada da empresa para prevenir incêndios, agir nos primeiros minutos de uma emergência, conduzir o abandono de área e prestar os primeiros socorros.',

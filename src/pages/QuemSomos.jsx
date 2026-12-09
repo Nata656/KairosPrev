@@ -12,7 +12,7 @@ const pillars = [
   {
     Icon: FaEye,
     title: 'Visão',
-    text: 'Ser referência em Segurança e Saúde no Trabalho na Baixada Santista, em São Paulo e região, reconhecida pela confiança, pela proximidade com o cliente e pela excelência técnica.',
+    text: 'Ser referência em Segurança e Saúde no Trabalho na Baixada Santista e região, reconhecida pela confiança, pela proximidade com o cliente e pela excelência técnica.',
   },
   {
     Icon: FaHandshake,
@@ -41,7 +41,7 @@ export default function QuemSomos() {
               A {site.name} é uma consultoria em Segurança do Trabalho e Saúde Ocupacional que nasceu com um propósito
               claro: proteger a vida de quem trabalha e ajudar as empresas a cumprirem a legislação de forma simples e
               sem burocracia. Com uma equipe técnica experiente, atendemos empresas de todos os portes, dos mais
-              diversos segmentos, na Baixada Santista, em São Paulo e região.
+              diversos segmentos, na Baixada Santista e região.
             </p>
             <p>
               Nosso diferencial é estar perto do cliente: vamos até a sua empresa, conhecemos a rotina de cada setor e

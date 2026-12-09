@@ -13,7 +13,7 @@ export const site = {
   whatsappMessage: 'Olá! Vim pelo site e gostaria de mais informações.',
   email: 'thiagocdo2016@gmail.com',
   // A empresa não tem endereço fixo: vai até o cliente
-  serviceArea: 'Baixada Santista, São Paulo e região',
+  serviceArea: 'Baixada Santista e região',
   social: {
     google: '#',
   },
