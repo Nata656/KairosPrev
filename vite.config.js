@@ -2,8 +2,7 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
-// BASE_PATH é definido na publicação do GitHub Pages ('/KairosPrev/').
-// Sem ele (no computador ou na Cloudflare), o site roda na raiz '/'.
+// O site é publicado na Cloudflare, na raiz do endereço ('/').
 export default defineConfig({
   base: process.env.BASE_PATH || '/',
   plugins: [react()],

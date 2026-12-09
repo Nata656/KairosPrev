@@ -11,7 +11,7 @@ import './PageBanner.css'
  * - overlap: deixa espaço para cards "sobrepostos" à borda de baixo
  */
 export default function PageBanner({ title, subtitle, text, image, imagePosition, tall, overlap, children }) {
-  // Ajusta o caminho para funcionar tanto na raiz quanto em /KairosPrev/ (GitHub Pages)
+  // Monta o caminho da imagem a partir da raiz do site
   const src = image && !/^https?:/.test(image) ? import.meta.env.BASE_URL + image.replace(/^\//, '') : image
   const style = src
     ? { '--banner-image': `url("${src}")`, '--banner-position': imagePosition || 'center' }
