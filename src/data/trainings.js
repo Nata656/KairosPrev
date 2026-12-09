@@ -70,7 +70,7 @@ export const trainings = [
   {
     slug: 'nr-11',
     code: 'NR-11',
-    title: 'Operação de Empilhadeira',
+    title: 'Transporte, Movimentação, Armazenagem e Manuseio de Materiais',
     fullTitle: 'Transporte, Movimentação, Armazenagem e Manuseio de Materiais',
     image: 'images/nr-11.jpg',
     imagePosition: 'center 45%',

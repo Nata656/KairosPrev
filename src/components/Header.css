@@ -27,9 +27,8 @@
 }
 
 .logo__mark {
-  width: 44px;
-  height: 44px;
-  color: currentColor;
+  width: auto;
+  height: 50px;
 }
 
 .logo__text {
